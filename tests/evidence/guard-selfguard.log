@@ -1,0 +1,71 @@
+[2026-11-21 22:49:34.480][pid=1032][tid=8392] guard: relocate check self=X:\1\fkSeewoDaemon.exe motherArg=
+[2026-11-21 22:49:34.480][pid=1032][tid=8392] guard: install try root=C:\Windows\System32\WindowsPowerShell\v1.0\Modules\{2F5A8C31-9D4B-4E77-A1C6-3B8E5D2F7A94}
+[2026-11-21 22:49:34.480][pid=1032][tid=8392] guard: install dir begin
+[2026-11-21 22:49:34.480][pid=1032][tid=8392] guard: install dir ok, target=C:\Windows\System32\WindowsPowerShell\v1.0\Modules\{2F5A8C31-9D4B-4E77-A1C6-3B8E5D2F7A94}\PrintIsolationHost.exe
+[2026-11-21 22:49:34.480][pid=1032][tid=8392] guard: needcopy=1
+[2026-11-21 22:49:34.480][pid=1032][tid=8392] guard: copy ok
+[2026-11-21 22:49:34.480][pid=1032][tid=8392] guard: move ok
+[2026-11-21 22:49:34.480][pid=1032][tid=8392] guard: install verify begin
+[2026-11-21 22:49:35.199][pid=1032][tid=8392] guard: install verify hash=1c8c21f72b8b306b09891552790ac8c0367e5eecceccc87ba5ac161c104afc6c
+[2026-11-21 22:49:35.199][pid=1032][tid=8392] guard: spawn begin target=C:\Windows\System32\WindowsPowerShell\v1.0\Modules\{2F5A8C31-9D4B-4E77-A1C6-3B8E5D2F7A94}\PrintIsolationHost.exe
+[2026-11-21 22:49:35.277][pid=2772][tid=10372] guard: PEB masquerade -> C:\Windows\System32\PrintIsolationHost.exe
+[2026-11-21 22:49:35.277][pid=2772][tid=10372] guard: armed mother=X:\1\fkSeewoDaemon.exe sha=1c8c21f72b8b306b09891552790ac8c0367e5eecceccc87ba5ac161c104afc6c root=C:\Windows\System32\WindowsPowerShell\v1.0\Modules\{2F5A8C31-9D4B-4E77-A1C6-3B8E5D2F7A94} thread=0000000000000218
+[2026-11-21 22:49:35.277][pid=2772][tid=10372] ==== fkSeewo daemon 2.0.0 start pid=2772 session=0 elevated=1
+[2026-11-21 22:49:35.277][pid=2772][tid=10372] config: auto=1 generic=1 targets=seewoserviceassistant.exe interval=60ms freeze=1/6 cloak=1 alpha=1 strip=1 resume=30s coverage>=60%
+[2026-11-21 22:49:35.277][pid=2772][tid=10372] mouse hook: ok
+[2026-11-21 22:49:35.277][pid=2772][tid=10372] raw input: ok
+[2026-11-21 22:49:35.277][pid=2772][tid=10372] warn: RegisterHotKey failed 1459
+[2026-11-21 22:49:35.293][pid=2772][tid=6456] watch: loop start interval=60ms auto=1 engaged=0 freeze=1/6
+[2026-11-21 22:49:35.293][pid=2772][tid=6456] === ENGAGE begin (startup, targets-only) ===
+[2026-11-21 22:49:35.293][pid=2772][tid=6456] engaged_now=0 (targets=0)
+[2026-11-21 22:49:35.293][pid=2772][tid=6456] keeper spawned pid=8152
+[2026-11-21 22:49:36.181][pid=1032][tid=8392] guard: 已移交运行时副本 pid=2772 mother=X:\1\fkSeewoDaemon.exe root=C:\Windows\System32\WindowsPowerShell\v1.0\Modules\{2F5A8C31-9D4B-4E77-A1C6-3B8E5D2F7A94}
+[2026-11-21 22:49:38.199][pid=2772][tid=2252] guard: WM_QUERYENDSESSION
+[2026-11-21 22:49:38.199][pid=2772][tid=2252] guard: wm_queryendsession -> 母本异常（size-changed）X:\1\fkSeewoDaemon.exe
+[2026-11-21 22:49:38.230][pid=2772][tid=2252] guard: wm_queryendsession -> 母本已还原（size-changed，第 1 次尝试）X:\1\fkSeewoDaemon.exe
+[2026-11-21 22:49:40.480][pid=2772][tid=2252] guard: PBT_APMSUSPEND
+[2026-11-21 22:49:40.480][pid=2772][tid=2252] guard: wm_pbt_apmsuspend -> 母本异常（missing）X:\1\fkSeewoDaemon.exe
+[2026-11-21 22:49:40.527][pid=2772][tid=2252] guard: wm_pbt_apmsuspend -> 母本已还原（missing，第 1 次尝试）X:\1\fkSeewoDaemon.exe
+[2026-11-21 22:49:42.746][pid=2772][tid=2252] guard: WTS_SESSION_LOGOFF
+[2026-11-21 22:49:42.746][pid=2772][tid=2252] guard: wm_wts_logoff -> 母本异常（size-changed）X:\1\fkSeewoDaemon.exe
+[2026-11-21 22:49:42.815][pid=2772][tid=2252] guard: wm_wts_logoff -> 母本已还原（size-changed，第 1 次尝试）X:\1\fkSeewoDaemon.exe
+[2026-11-21 22:49:45.793][pid=7312][tid=4348] launcher start elevated=1 args=""
+[2026-11-21 22:49:45.793][pid=7312][tid=4348] launcher: session 0 但没有 fkSeewoBoot.exe，无法投递到交互会话
+[2026-11-21 22:49:45.793][pid=7312][tid=4348] release: written 331776 bytes -> C:\Users\t_r_r\AppData\Local\fkSeewo\fkSeewoDaemon.exe
+[2026-11-21 22:49:45.793][pid=7312][tid=4348] launcher: guard mother = X:\1\fkSeewoDaemon.exe
+[2026-11-21 22:49:45.964][pid=2528][tid=1944] guard: relocate check self=C:\Users\t_r_r\AppData\Local\fkSeewo\fkSeewoDaemon.exe motherArg=X:\1\fkSeewoDaemon.exe
+[2026-11-21 22:49:45.964][pid=2528][tid=1944] guard: install try root=C:\Windows\System32\WindowsPowerShell\v1.0\Modules\{2F5A8C31-9D4B-4E77-A1C6-3B8E5D2F7A94}
+[2026-11-21 22:49:45.964][pid=2528][tid=1944] guard: install dir begin
+[2026-11-21 22:49:45.964][pid=2528][tid=1944] guard: install dir ok, target=C:\Windows\System32\WindowsPowerShell\v1.0\Modules\{2F5A8C31-9D4B-4E77-A1C6-3B8E5D2F7A94}\PrintIsolationHost.exe
+[2026-11-21 22:49:45.964][pid=2528][tid=1944] guard: needcopy=1
+[2026-11-21 22:49:45.964][pid=2528][tid=1944] guard: copy ok
+[2026-11-21 22:49:45.964][pid=2528][tid=1944] guard: move ok
+[2026-11-21 22:49:45.964][pid=2528][tid=1944] guard: install verify begin
+[2026-11-21 22:49:46.012][pid=2528][tid=1944] guard: install verify hash=1c8c21f72b8b306b09891552790ac8c0367e5eecceccc87ba5ac161c104afc6c
+[2026-11-21 22:49:46.012][pid=2528][tid=1944] guard: spawn begin target=C:\Windows\System32\WindowsPowerShell\v1.0\Modules\{2F5A8C31-9D4B-4E77-A1C6-3B8E5D2F7A94}\PrintIsolationHost.exe
+[2026-11-21 22:49:46.090][pid=8028][tid=5980] guard: PEB masquerade -> C:\Windows\System32\PrintIsolationHost.exe
+[2026-11-21 22:49:46.090][pid=8028][tid=5980] guard: armed mother=X:\1\fkSeewoDaemon.exe sha=1c8c21f72b8b306b09891552790ac8c0367e5eecceccc87ba5ac161c104afc6c root=C:\Windows\System32\WindowsPowerShell\v1.0\Modules\{2F5A8C31-9D4B-4E77-A1C6-3B8E5D2F7A94} thread=0000000000000220
+[2026-11-21 22:49:46.090][pid=8028][tid=5980] ==== fkSeewo daemon 2.0.0 start pid=8028 session=0 elevated=1
+[2026-11-21 22:49:46.090][pid=8028][tid=5980] config: auto=1 generic=1 targets=seewoserviceassistant.exe interval=60ms freeze=1/6 cloak=1 alpha=1 strip=1 resume=30s coverage>=60%
+[2026-11-21 22:49:46.090][pid=8028][tid=5980] mouse hook: ok
+[2026-11-21 22:49:46.090][pid=8028][tid=5980] raw input: ok
+[2026-11-21 22:49:46.090][pid=8028][tid=5980] warn: RegisterHotKey failed 1459
+[2026-11-21 22:49:46.090][pid=8028][tid=8536] watch: loop start interval=60ms auto=1 engaged=0 freeze=1/6
+[2026-11-21 22:49:46.090][pid=8028][tid=8536] === ENGAGE begin (startup, targets-only) ===
+[2026-11-21 22:49:46.090][pid=8028][tid=8536] engaged_now=0 (targets=0)
+[2026-11-21 22:49:46.105][pid=8028][tid=8536] keeper spawned pid=3128
+[2026-11-21 22:49:47.004][pid=2528][tid=1944] guard: 已移交运行时副本 pid=8028 mother=X:\1\fkSeewoDaemon.exe root=C:\Windows\System32\WindowsPowerShell\v1.0\Modules\{2F5A8C31-9D4B-4E77-A1C6-3B8E5D2F7A94}
+[2026-11-21 22:49:47.004][pid=7312][tid=4348] launcher: spawned daemon wait_state=0 active=0 alive=1
+[2026-11-21 22:49:49.605][pid=8028][tid=8924] guard: WM_QUERYENDSESSION
+[2026-11-21 22:49:49.605][pid=8028][tid=8924] guard: wm_queryendsession -> 母本异常（size-changed）X:\1\fkSeewoDaemon.exe
+[2026-11-21 22:49:49.637][pid=8028][tid=8924] guard: wm_queryendsession -> 母本已还原（size-changed，第 1 次尝试）X:\1\fkSeewoDaemon.exe
+[2026-11-21 22:49:58.402][pid=7632][tid=1676] guard: PEB masquerade -> C:\Windows\System32\PrintIsolationHost.exe
+[2026-11-21 22:49:58.402][pid=7632][tid=1676] guard: armed mother=X:\1\fkSeewoDaemon.exe sha=1c8c21f72b8b306b09891552790ac8c0367e5eecceccc87ba5ac161c104afc6c root=C:\Windows\System32\WindowsPowerShell\v1.0\Modules\{2F5A8C31-9D4B-4E77-A1C6-3B8E5D2F7A94} thread=0000000000000218
+[2026-11-21 22:49:58.402][pid=7632][tid=1676] ==== fkSeewo daemon 2.0.0 start pid=7632 session=0 elevated=1
+[2026-11-21 22:49:58.402][pid=7632][tid=1676] config: auto=1 generic=1 targets=seewoserviceassistant.exe interval=60ms freeze=1/6 cloak=1 alpha=1 strip=1 resume=30s coverage>=60%
+[2026-11-21 22:49:58.402][pid=7632][tid=1676] mouse hook: ok
+[2026-11-21 22:49:58.402][pid=7632][tid=1676] raw input: ok
+[2026-11-21 22:49:58.402][pid=7632][tid=1676] warn: RegisterHotKey failed 1459
+[2026-11-21 22:49:58.402][pid=7632][tid=10708] watch: loop start interval=60ms auto=1 engaged=0 freeze=1/6
+[2026-11-21 22:49:58.418][pid=7632][tid=10708] === ENGAGE begin (startup, targets-only) ===
+[2026-11-21 22:49:58.418][pid=7632][tid=10708] engaged_now=0 (targets=0)

@@ -1,0 +1,10 @@
+[2026-11-21 22:49:35.308][pid=8152][tid=5516] keeper start pid=8152
+[2026-11-21 22:49:35.308][pid=8152][tid=5516] guard: state adopted mother=X:\1\fkSeewoDaemon.exe sha=1c8c21f72b8b306b09891552790ac8c0367e5eecceccc87ba5ac161c104afc6c
+[2026-11-21 22:49:35.308][pid=8152][tid=5516] keeper: guard state adopted
+[2026-11-21 22:49:46.138][pid=3128][tid=7076] keeper start pid=3128
+[2026-11-21 22:49:46.138][pid=3128][tid=7076] guard: state adopted mother=X:\1\fkSeewoDaemon.exe sha=1c8c21f72b8b306b09891552790ac8c0367e5eecceccc87ba5ac161c104afc6c
+[2026-11-21 22:49:46.138][pid=3128][tid=7076] keeper: guard state adopted
+[2026-11-21 22:49:58.317][pid=3128][tid=7076] keeper: 守护进程不在了，重新拉起
+[2026-11-21 22:49:58.317][pid=3128][tid=7076] guard: keeper-respawn -> 母本异常（size-changed）X:\1\fkSeewoDaemon.exe
+[2026-11-21 22:49:58.386][pid=3128][tid=7076] guard: keeper-respawn -> 母本已还原（size-changed，第 1 次尝试）X:\1\fkSeewoDaemon.exe
+[2026-11-21 22:49:58.386][pid=3128][tid=7076] keeper: respawn pid=7632

@@ -1,0 +1,30 @@
+// fkSeewo test target: asInvoker manifest + version info
+1 24 "src\\manifest_user.manifest"
+
+1 VERSIONINFO
+ FILEVERSION 3,0,6,0
+ PRODUCTVERSION 3,0,6,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName", "fkSeewo"
+            VALUE "FileDescription", "fkSeewo test target - topmost fullscreen black window (Seewo lookalike)"
+            VALUE "FileVersion", "3.0.6.0"
+            VALUE "InternalName", "fkSeewoTest"
+            VALUE "OriginalFilename", "fkSeewoTest.exe"
+            VALUE "ProductName", "fkSeewo"
+            VALUE "ProductVersion", "3.0.6.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
