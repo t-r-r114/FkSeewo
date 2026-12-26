@@ -1,0 +1,28 @@
+# ---- 构建产物（build.ps1 / build-release.ps1）----
+/bin/
+/obj/
+/obj-rel/
+/payload/
+/payload-rel/
+/dist/
+/tmp/
+*.obj
+*.pdb
+*.ilk
+*.res
+*.exp
+*.lib
+
+# ---- 构建期生成的头文件（tools/mkcfg.ps1、tools/mkhook.ps1 每次构建重新生成）----
+/src/gen_cfg.h
+/src/gen_secret.h
+/src/gen_hook.h
+
+# ---- 根目录临时调试脚本（仅本机使用）----
+/tmp-*.ps1
+/tmp-*.bat
+
+# ---- 编辑器 / Visual Studio ----
+.vs/
+*.user
+*.suo
